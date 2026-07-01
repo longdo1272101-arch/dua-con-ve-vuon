@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Đưa Con Về Vườn — Nhận sách MIỄN PHÍ trước khi xuất bản | FARMILY</title>
+<meta name="description" content="Bản thảo các chương đầu cuốn 'Đưa Con Về Vườn' — cách bố mẹ bận rộn cho con lớn lên gần thiên nhiên & ăn sạch mà không phải bỏ phố về quê. Để lại email, tôi gửi ngay." />
+
+<!-- Open Graph (chia sẻ link đẹp trên FB/Zalo) -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Đưa Con Về Vườn — Nhận sách MIỄN PHÍ trước khi xuất bản" />
+<meta property="og:description" content="Cách cho con thành phố lớn lên gần thiên nhiên & ăn sạch. Tôi gửi cuốn sách cho bạn ngay qua email." />
+<meta property="og:image" content="bia-sach.png" />
+<!-- [KHI DEPLOY] đổi og:image thành URL tuyệt đối, vd: https://mien-cua-anh.com/bia-sach.png -->
+
+<style>
+  :root{
+    --bg:#f6f1e8;
+    --bg-2:#fffdf8;
+    --panel:#ffffff;
+    --green:#2f5d3a;
+    --green-2:#3f7a4e;
+    --green-soft:rgba(47,93,58,.10);
+    --rose:#b08a8e;
+    --rose-soft:rgba(176,138,142,.16);
+    --earth:#c07a3e;
+    --ink:#2a2620;
+    --muted:#6f6a60;
+    --line:rgba(42,38,32,.10);
+    --ok:#2f8f63;
+    --radius:16px;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;
+    background:
+      radial-gradient(1100px 560px at 82% -10%, rgba(176,138,142,.16), transparent 60%),
+      radial-gradient(900px 500px at -8% 8%, rgba(47,93,58,.10), transparent 60%),
+      var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  a{color:inherit}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    border-bottom:1px solid var(--line);
+    background:rgba(246,241,232,.8);
+    backdrop-filter:blur(8px);
+    position:sticky;top:0;z-index:50;
+  }
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px;color:var(--green)}
+  .brand .mark{
+    width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--green),var(--green-2));color:#fff;font-size:17px;
+  }
+  .brand small{display:block;font-weight:600;color:var(--rose);letter-spacing:2px;font-size:10px}
+  .topbar .cta-mini{
+    font-size:13px;font-weight:700;color:#fff;
+    background:linear-gradient(135deg,var(--green),var(--green-2));
+    padding:9px 16px;border-radius:999px;text-decoration:none;white-space:nowrap;
+  }
+  @media(max-width:560px){.topbar .cta-mini{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:54px 0 30px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:12.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;
+    color:#8a5c61;background:var(--rose-soft);border:1px solid rgba(176,138,142,.4);
+    padding:7px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--rose)}
+  h1{
+    font-size:clamp(29px,4.4vw,50px);line-height:1.1;font-weight:900;letter-spacing:-.5px;
+    margin-bottom:18px;color:#241f18;
+  }
+  h1 .g{color:var(--green)}
+  .lede{font-size:clamp(16px,1.7vw,19px);color:var(--muted);max-width:560px;margin-bottom:24px}
+  .lede b{color:var(--ink)}
+  .trust-row{display:flex;flex-wrap:wrap;gap:18px;color:var(--muted);font-size:14px}
+  .trust-row span{display:inline-flex;align-items:center;gap:7px}
+  .trust-row .ico{color:var(--green-2);font-weight:900}
+
+  /* ---------- Form card ---------- */
+  .card{
+    background:linear-gradient(180deg,var(--panel),var(--bg-2));
+    border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 28px;box-shadow:0 30px 60px -34px rgba(42,38,32,.45);
+    position:relative;
+  }
+  .card::before{
+    content:"MIỄN PHÍ";position:absolute;top:-13px;right:22px;
+    background:linear-gradient(135deg,var(--earth),#e0954f);color:#fff;
+    font-weight:800;font-size:11px;letter-spacing:1.5px;padding:6px 14px;border-radius:999px;
+  }
+  .card h2{font-size:21px;font-weight:800;margin-bottom:4px;color:var(--green)}
+  .card .sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:#4a463e}
+  .field input{
+    width:100%;padding:14px 15px;border-radius:11px;font-size:15px;
+    background:#fbf8f2;border:1px solid var(--line);color:var(--ink);outline:none;transition:.2s;
+  }
+  .field input::placeholder{color:#a59f93}
+  .field input:focus{border-color:var(--green-2);box-shadow:0 0 0 3px var(--green-soft)}
+  .btn-cta{
+    width:100%;border:none;cursor:pointer;margin-top:6px;
+    background:linear-gradient(135deg,var(--green),var(--green-2));color:#fff;
+    font-size:16.5px;font-weight:900;letter-spacing:.4px;padding:16px;border-radius:12px;
+    box-shadow:0 14px 30px -12px rgba(47,93,58,.6);transition:transform .12s, box-shadow .2s;
+  }
+  .btn-cta:hover{transform:translateY(-2px);box-shadow:0 20px 38px -12px rgba(47,93,58,.75)}
+  .btn-cta:active{transform:translateY(0)}
+  .privacy{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:12.5px;margin-top:14px;justify-content:center}
+  .privacy .ico{color:var(--ok)}
+  .form-msg{display:none;margin-top:12px;font-size:14px;padding:12px 14px;border-radius:10px}
+  .form-msg.show{display:block}
+  .form-msg.err{background:rgba(214,84,84,.1);border:1px solid rgba(214,84,84,.35);color:#b8453f}
+  .form-msg.success{background:rgba(47,143,99,.12);border:1px solid rgba(47,143,99,.4);color:#1f7a51;text-align:center}
+
+  /* ---------- Book cover (ảnh thật) ---------- */
+  .book-img{display:block;width:236px;max-width:78%;margin:0 auto 12px;filter:drop-shadow(0 22px 30px rgba(42,38,32,.28))}
+  /* ---------- Book mockup (CSS — dự phòng nếu chưa có ảnh) ---------- */
+  .book{width:206px;aspect-ratio:3/4.2;margin:0 auto 8px;perspective:900px}
+  .book .cover{
+    width:100%;height:100%;border-radius:5px 11px 11px 5px;overflow:hidden;
+    border:1px solid rgba(42,38,32,.18);
+    box-shadow:-14px 18px 40px -14px rgba(42,38,32,.55), inset 6px 0 0 rgba(255,255,255,.5);
+    transform:rotateY(-15deg);transform-style:preserve-3d;
+    display:flex;flex-direction:column;background:#fff;
+  }
+  .book .photo{
+    flex:0 0 56%;
+    background:
+      radial-gradient(120px 80px at 50% 30%, rgba(255,255,255,.35), transparent 60%),
+      linear-gradient(160deg,#5a8a4a,#39632f 60%,#2c4d27);
+    display:grid;place-items:center;font-size:46px;
+  }
+  .book .band{
+    background:var(--rose);color:#fff;font-size:7.5px;letter-spacing:.6px;font-style:italic;
+    text-align:center;padding:6px 8px;line-height:1.3;
+  }
+  .book .titlebox{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:8px 10px;text-align:center}
+  .book .title{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:900;color:#241f18;line-height:1.02}
+  .book .subtitle{font-family:Georgia,serif;font-style:italic;font-size:7.5px;color:var(--rose);letter-spacing:.4px;margin-top:6px;text-transform:uppercase}
+  .book .author{font-family:Georgia,serif;font-size:8px;letter-spacing:1.5px;color:#7a756b;margin-top:8px;text-transform:uppercase}
+
+  /* ---------- Sections ---------- */
+  section.block{padding:46px 0;border-top:1px solid var(--line)}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 34px}
+  .sec-head .eyebrow{margin-bottom:14px}
+  .sec-head h2{font-size:clamp(24px,3vw,34px);font-weight:900;letter-spacing:-.5px;color:#241f18}
+  .sec-head p{color:var(--muted);margin-top:10px}
+
+  .benefits{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .benefit{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;
+    display:flex;gap:14px;align-items:flex-start;transition:.2s;
+  }
+  .benefit:hover{border-color:rgba(47,93,58,.4);transform:translateY(-3px);box-shadow:0 16px 30px -22px rgba(42,38,32,.4)}
+  .benefit .num{
+    flex:none;width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--green-soft);border:1px solid rgba(47,93,58,.3);color:var(--green);font-weight:900;font-size:18px;
+  }
+  .benefit h3{font-size:16.5px;margin-bottom:5px;color:#241f18}
+  .benefit p{color:var(--muted);font-size:14px}
+
+  /* ---------- Authority ---------- */
+  .auth{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .auth .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+  .stat .n{font-size:30px;font-weight:900;color:var(--green)}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:4px}
+  .auth blockquote{
+    border-left:3px solid var(--rose);padding:6px 0 6px 20px;color:#3a352d;font-size:17px;font-style:italic;
+  }
+  .auth blockquote footer{margin-top:10px;color:var(--muted);font-size:14px;font-style:normal}
+
+  /* ---------- Final CTA ---------- */
+  .final{
+    text-align:center;
+    background:
+      radial-gradient(600px 300px at 50% 0%, rgba(47,93,58,.12), transparent 70%),
+      var(--bg-2);
+    border:1px solid rgba(47,93,58,.22);border-radius:22px;padding:46px 26px;margin:46px 0;
+  }
+  .final h2{font-size:clamp(24px,3.2vw,36px);font-weight:900;max-width:680px;margin:0 auto 12px;color:#241f18}
+  .final p{color:var(--muted);max-width:560px;margin:0 auto 24px}
+  .final a.btn-cta{display:inline-block;width:auto;text-decoration:none;padding:16px 40px}
+
+  /* ---------- Footer ---------- */
+  footer.site{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px;text-align:center}
+  footer.site a{color:var(--green);text-decoration:none;font-weight:600}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:34px}
+    .hero .left{text-align:center}
+    .hero .left .eyebrow{margin-left:auto;margin-right:auto}
+    .lede{margin-left:auto;margin-right:auto}
+    .trust-row{justify-content:center}
+    .auth{grid-template-columns:1fr}
+  }
+  @media(max-width:600px){
+    .benefits{grid-template-columns:1fr}
+    .auth .stats{grid-template-columns:1fr 1fr}
+    .hero{padding:34px 0 10px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark">🌱</span>
+      <div>ĐƯA CON VỀ VƯỜN<small>FARMILY</small></div>
+    </div>
+    <a href="#dangky" class="cta-mini">Nhận sách miễn phí →</a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="left">
+      <span class="eyebrow"><span class="dot"></span> Dành cho bố mẹ thành phố bận rộn</span>
+      <h1>Cho con lớn lên <span class="g">gần thiên nhiên &amp; ăn sạch</span> — mà không phải bỏ phố về quê</h1>
+      <p class="lede">
+        Tôi vừa viết xong những chương đầu cuốn <b>“Đưa Con Về Vườn”</b>.
+        Để lại email, tôi gửi nó cho bạn ngay — <b>trước khi xuất bản</b>, hoàn toàn miễn phí.
+      </p>
+      <div class="trust-row">
+        <span><span class="ico">✓</span> Đọc trước khi phát hành</span>
+        <span><span class="ico">✓</span> Không spam, hủy nhận bất cứ lúc nào</span>
+        <span><span class="ico">✓</span> Gửi ngay vào hộp thư</span>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="card" id="dangky">
+      <img src="bia-sach.png" alt="Bìa sách Đưa Con Về Vườn — FARMILY" class="book-img" />
+      <h2>Gửi sách cho tôi</h2>
+      <p class="sub">Nhập thông tin — tôi gửi cuốn “Đưa Con Về Vườn” qua email trong vài phút.</p>
+
+      <!--
+        [KẾT NỐI EMAIL] Đổi đoạn xử lý trong <script> sang fetch() POST tới endpoint dịch vụ anh dùng
+        (Systeme.io / Mailchimp / ConvertKit / Google Form / GetResponse...).
+        Hiện form chạy demo: validate + báo thành công + lưu tạm vào trình duyệt.
+      -->
+      <form id="leadForm" novalidate>
+        <div class="field">
+          <label for="name">Họ và tên</label>
+          <input id="name" name="name" type="text" placeholder="VD: Nguyễn Thu Hà" autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="email">Địa chỉ email</label>
+          <input id="email" name="email" type="email" placeholder="ban@email.com" autocomplete="email" />
+        </div>
+        <button type="submit" class="btn-cta">📩 GỬI SÁCH CHO TÔI NGAY</button>
+        <div class="privacy"><span class="ico">🔒</span> Tôi tôn trọng email của bạn. Tuyệt đối không spam.</div>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BENEFITS ===== -->
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="dot"></span> Bên trong cuốn sách</span>
+      <h2>Bạn sẽ khám phá…</h2>
+      <p>Cách để con thành phố được chạm vào thiên nhiên thật — dù cả nhà vẫn sống giữa lòng phố.</p>
+    </div>
+    <div class="benefits">
+      <div class="benefit">
+        <div class="num">01</div>
+        <div><h3>Cai iPad bằng mảnh vườn</h3><p>Vì sao đứa trẻ được nghịch đất, hái rau, cho gà ăn lại tự bớt dán mắt vào màn hình — và cách bắt đầu dù bạn ở giữa phố.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="num">02</div>
+        <div><h3>Bữa cơm sạch cả nhà yên tâm</h3><p>Cách để con ăn rau củ, thịt cá do chính tay mình chăm — không còn nơm nớp lo hóa chất trong từng bữa.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="num">03</div>
+        <div><h3>Cuối tuần gắn kết, hết lướt mall</h3><p>Biến ngày nghỉ thành buổi cả nhà về vườn: con chạy nhảy, bố mẹ sống chậm lại và thật sự ở bên nhau.</p></div>
+      </div>
+      <div class="benefit">
+        <div class="num">04</div>
+        <div><h3>Dạy con bằng đất, không bằng lời</h3><p>Những bài học về sự sống, kiên nhẫn và lòng biết ơn mà chỉ một khu vườn mới dạy được cho con.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AUTHORITY ===== -->
+<section class="block">
+  <div class="wrap auth">
+    <div>
+      <span class="eyebrow"><span class="dot"></span> Vì sao nên đọc</span>
+      <blockquote>
+        “Tôi muốn người thành phố được chạm tay vào cuộc sống vùng quê thật —
+        và để con cái chúng ta lớn lên biết con gà, quả cà ngoài đời ra sao.”
+        <footer>— Long, người sáng lập FARMILY</footer>
+      </blockquote>
+    </div>
+    <div class="stats">
+      <!-- [CẦN BỔ SUNG] Thay số liệu thật của anh vào đây. Đừng để số bịa. -->
+      <div class="stat"><div class="n">[•]</div><div class="l">Gia đình đã về vườn</div></div>
+      <div class="stat"><div class="n">[•]</div><div class="l">Luống rau đang chăm</div></div>
+      <div class="stat"><div class="n">100%</div><div class="l">Miễn phí, không bán</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">Spam — chỉ giá trị</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<div class="wrap">
+  <div class="final">
+    <span class="eyebrow"><span class="dot"></span> Số lượng đọc sớm có hạn</span>
+    <h2>Nhận cuốn “Đưa Con Về Vườn” trước khi nó được xuất bản</h2>
+    <p>Để lại email hôm nay — gia nhập số ít bố mẹ được đọc đầu tiên và áp dụng trước phần còn lại.</p>
+    <a href="#dangky" class="btn-cta">📩 GỬI SÁCH CHO TÔI NGAY</a>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site">
+  <div class="wrap">
+    <p>© 2026 <b>FARMILY</b> — Nông trại online cho gia đình thành phố. Mọi quyền được bảo lưu.</p>
+    <p style="margin-top:6px">
+      <a href="#">Chính sách bảo mật</a> · <a href="#">Liên hệ</a> ·
+      <span>Chúng tôi không bao giờ chia sẻ email của bạn cho bên thứ ba.</span>
+    </p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var form = document.getElementById('leadForm');
+    var msg  = document.getElementById('formMsg');
+    var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    function show(type, text){
+      msg.className = 'form-msg show ' + type;
+      msg.innerHTML = text;
+    }
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name  = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+
+      if(name.length < 2){ show('err','⚠️ Vui lòng nhập họ tên của bạn.'); return; }
+      if(!emailRe.test(email)){ show('err','⚠️ Email chưa hợp lệ, bạn kiểm tra lại giúp nhé.'); return; }
+
+      // --- DEMO: lưu tạm + báo thành công ---
+      // [KẾT NỐI THẬT] Thay khối này bằng fetch() POST sang endpoint email service của anh.
+      try{
+        var leads = JSON.parse(localStorage.getItem('farmily_leads') || '[]');
+        leads.push({name:name, email:email, at:new Date().toISOString()});
+        localStorage.setItem('farmily_leads', JSON.stringify(leads));
+      }catch(_){}
+
+      show('success', '✅ <b>Tuyệt vời, ' + name.split(' ').slice(-1)[0] + '!</b><br>Cuốn “Đưa Con Về Vườn” đang trên đường tới hộp thư <b>' + email + '</b>. Nhớ kiểm tra cả mục Quảng cáo/Spam nhé.');
+      form.querySelector('button').textContent = '✓ Đã gửi yêu cầu';
+      form.querySelector('button').disabled = true;
+
+      // [TÙY CHỌN] Chuyển sang trang cảm ơn:
+      // window.location.href = 'cam-on.html';
+    });
+  })();
+</script>
+</body>
+</html>
